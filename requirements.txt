@@ -1,0 +1,5 @@
+# TrailerCut AI planner: zero runtime dependencies (pure Python stdlib).
+# matplotlib + Pillow are only needed to regenerate the demo chart /
+# CLI images via scripts/run_demo.py.
+matplotlib>=3.6
+Pillow>=10

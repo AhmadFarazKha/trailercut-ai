@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trailercut-ai"
+version = "1.0.0"
+description = "Transcript-driven trailer planning: hook-scored segment selection, five-beat trailer assembly, spoiler guard, EDL + ffmpeg render manifest + re-timed captions from an SRT transcript and scene list."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = [
+    "ai-video",
+    "trailer",
+    "generative-ai",
+    "video-editing",
+    "srt",
+    "ffmpeg",
+    "nlp",
+    "python",
+]
+# The planner itself has zero runtime dependencies (pure stdlib).
+dependencies = []
+
+[project.optional-dependencies]
+demo = ["matplotlib>=3.6", "Pillow>=10"]
+
+[project.scripts]
+trailercut = "trailercut.cli:main"
+
+[tool.setuptools]
+packages = ["trailercut"]
