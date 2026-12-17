@@ -1,0 +1,82 @@
+[
+  {
+    "scene_id": "S01",
+    "title": "The Dark Lighthouse",
+    "start_s": 0,
+    "end_s": 70,
+    "location": "Harbour tower",
+    "description": "The lighthouse fails and a signal rises from beneath the water."
+  },
+  {
+    "scene_id": "S02",
+    "title": "The Father's Map",
+    "start_s": 70,
+    "end_s": 135,
+    "location": "Chart room",
+    "description": "Maya finds a hidden channel drawn on her missing father's map."
+  },
+  {
+    "scene_id": "S03",
+    "title": "Storm Warning",
+    "start_s": 135,
+    "end_s": 200,
+    "location": "Harbour wall",
+    "description": "A storm approaches; the fleet will be trapped without the channel."
+  },
+  {
+    "scene_id": "S04",
+    "title": "The Turning Mirror",
+    "start_s": 200,
+    "end_s": 265,
+    "location": "Signal room",
+    "description": "The tower mirror moves on its own and the stairs flood."
+  },
+  {
+    "scene_id": "S05",
+    "title": "Name Behind the Mirror",
+    "start_s": 265,
+    "end_s": 330,
+    "location": "Tower archive",
+    "description": "Evidence that Maya's father survived the night he vanished."
+  },
+  {
+    "scene_id": "S06",
+    "title": "Sailing the Meridian",
+    "start_s": 330,
+    "end_s": 395,
+    "location": "Open sea",
+    "description": "The crew sails the forbidden line as instruments fail."
+  },
+  {
+    "scene_id": "S07",
+    "title": "City Under Glass",
+    "start_s": 395,
+    "end_s": 460,
+    "location": "Beneath the reef",
+    "description": "A mirrored city appears below the water."
+  },
+  {
+    "scene_id": "S08",
+    "title": "The Whispering Hull",
+    "start_s": 460,
+    "end_s": 520,
+    "location": "The boat",
+    "description": "Voices under the hull test the crew's trust."
+  },
+  {
+    "scene_id": "S09",
+    "title": "The Door in the Water",
+    "start_s": 520,
+    "end_s": 575,
+    "location": "The Meridian gate",
+    "description": "The key, the flare and the opening door."
+  },
+  {
+    "scene_id": "S10",
+    "title": "The Reveal",
+    "start_s": 575,
+    "end_s": 606,
+    "location": "Mirror city",
+    "description": "The council's secret is exposed and the light returns."
+  }
+]

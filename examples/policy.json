@@ -1,0 +1,8 @@
+{
+  "target_duration_s": 60,
+  "min_cut_s": 2.5,
+  "max_cut_s": 8.0,
+  "title_card_s": 3.0,
+  "spoiler_fraction": 0.1,
+  "allow_spoilers": false
+}
