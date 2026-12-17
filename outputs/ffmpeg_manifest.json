@@ -1,0 +1,119 @@
+{
+  "title": "The Glass Meridian",
+  "source": "glass_meridian.mp4",
+  "output": "trailer.mp4",
+  "trailer_duration_s": 60.0,
+  "note": "Commands are data for review/render backend. TrailerCut plans cuts; it does not render video.",
+  "cuts": [
+    {
+      "order": 1,
+      "beat": "cold_open",
+      "kind": "source_cut",
+      "source_start_s": 160.2,
+      "source_end_s": 165.4,
+      "duration_s": 5.2,
+      "output_part": "part_01.mp4",
+      "command": "ffmpeg -y -ss 160.200 -i glass_meridian.mp4 -t 5.200 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_01.mp4"
+    },
+    {
+      "order": 2,
+      "beat": "setup",
+      "kind": "source_cut",
+      "source_start_s": 58.7,
+      "source_end_s": 65.1,
+      "duration_s": 6.4,
+      "output_part": "part_02.mp4",
+      "command": "ffmpeg -y -ss 58.700 -i glass_meridian.mp4 -t 6.400 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_02.mp4"
+    },
+    {
+      "order": 3,
+      "beat": "setup",
+      "kind": "source_cut",
+      "source_start_s": 149.1,
+      "source_end_s": 154.7,
+      "duration_s": 5.6,
+      "output_part": "part_03.mp4",
+      "command": "ffmpeg -y -ss 149.100 -i glass_meridian.mp4 -t 5.600 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_03.mp4"
+    },
+    {
+      "order": 4,
+      "beat": "escalation",
+      "kind": "source_cut",
+      "source_start_s": 192.7,
+      "source_end_s": 199.1,
+      "duration_s": 6.4,
+      "output_part": "part_04.mp4",
+      "command": "ffmpeg -y -ss 192.700 -i glass_meridian.mp4 -t 6.400 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_04.mp4"
+    },
+    {
+      "order": 5,
+      "beat": "escalation",
+      "kind": "source_cut",
+      "source_start_s": 249.4,
+      "source_end_s": 254.6,
+      "duration_s": 5.2,
+      "output_part": "part_05.mp4",
+      "command": "ffmpeg -y -ss 249.400 -i glass_meridian.mp4 -t 5.200 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_05.mp4"
+    },
+    {
+      "order": 6,
+      "beat": "escalation",
+      "kind": "source_cut",
+      "source_start_s": 292.2,
+      "source_end_s": 296.4,
+      "duration_s": 4.2,
+      "output_part": "part_06.mp4",
+      "command": "ffmpeg -y -ss 292.200 -i glass_meridian.mp4 -t 4.200 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_06.mp4"
+    },
+    {
+      "order": 7,
+      "beat": "escalation",
+      "kind": "source_cut",
+      "source_start_s": 403.2,
+      "source_end_s": 408.8,
+      "duration_s": 5.6,
+      "output_part": "part_07.mp4",
+      "command": "ffmpeg -y -ss 403.200 -i glass_meridian.mp4 -t 5.600 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_07.mp4"
+    },
+    {
+      "order": 8,
+      "beat": "escalation",
+      "kind": "source_cut",
+      "source_start_s": 436.9,
+      "source_end_s": 442.9,
+      "duration_s": 6.0,
+      "output_part": "part_08.mp4",
+      "command": "ffmpeg -y -ss 436.900 -i glass_meridian.mp4 -t 6.000 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_08.mp4"
+    },
+    {
+      "order": 9,
+      "beat": "climax_tease",
+      "kind": "source_cut",
+      "source_start_s": 458.7,
+      "source_end_s": 465.1,
+      "duration_s": 6.4,
+      "output_part": "part_09.mp4",
+      "command": "ffmpeg -y -ss 458.700 -i glass_meridian.mp4 -t 6.400 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_09.mp4"
+    },
+    {
+      "order": 10,
+      "beat": "climax_tease",
+      "kind": "source_cut",
+      "source_start_s": 470.6,
+      "source_end_s": 476.6,
+      "duration_s": 6.0,
+      "output_part": "part_10.mp4",
+      "command": "ffmpeg -y -ss 470.600 -i glass_meridian.mp4 -t 6.000 -c:v libx264 -c:a aac -avoid_negative_ts make_zero part_10.mp4"
+    },
+    {
+      "order": 11,
+      "beat": "title_card",
+      "kind": "title_card",
+      "duration_s": 3.0,
+      "text": "The Glass Meridian",
+      "note": "Generate title card in the render backend (drawtext / design tool); no source footage used."
+    }
+  ],
+  "concat_list": "file 'part_01.mp4'\nfile 'part_02.mp4'\nfile 'part_03.mp4'\nfile 'part_04.mp4'\nfile 'part_05.mp4'\nfile 'part_06.mp4'\nfile 'part_07.mp4'\nfile 'part_08.mp4'\nfile 'part_09.mp4'\nfile 'part_10.mp4'\n",
+  "concat_command": "ffmpeg -y -f concat -safe 0 -i concat_list.txt -c copy trailer.mp4"
+}

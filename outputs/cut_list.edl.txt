@@ -1,0 +1,15 @@
+TITLE: The Glass Meridian — trailer cut list (TrailerCut AI)
+SOURCE: glass_meridian.mp4  TARGET: 60s  PLANNED: 60.0s
+
+  #  BEAT          SOURCE IN SOURCE OUT TRAILER IN   DUR   HOOK  LINE
+  1  cold_open         02:40      02:45      00:00  5.2s   67.8  Grab the logbook, grab the key, and do not look back!
+  2  setup             00:59      01:05      00:05  6.4s   64.4  My father drew this map the night he disappeared. Look at the hidden lin
+  3  setup             02:29      02:35      00:12  5.6s   65.4  Run! The lower stairs are flooding and the door will not hold!
+  4  escalation        03:13      03:19      00:17  6.4s   64.2  Father, if you can hear me, I found your name carved behind the mirror.
+  5  escalation        04:09      04:15      00:24  5.2s   66.4  The boat is breaking apart on the reef! Move, move, move!
+  6  escalation        04:52      04:56      00:29  4.2s   63.4  The compass is spinning. North is beneath us now, how is that possible?
+  7  escalation        06:43      06:49      00:33  5.6s   66.6  Fire the flare! Let the harbour see where the truth is hiding!
+  8  escalation        07:17      07:23      00:39  6.0s   64.7  Then prove it. Jump with me when the mirror opens, or stay forever.
+  9  climax_tease      07:39      07:45      00:45  6.4s   64.3  The door in the water is opening, and the storm is screaming behind us!
+ 10  climax_tease      07:51      07:57      00:51  6.0s   62.3  Maya, the key is burning through my hand. It wants the lock, now!
+ 11  title_card        --:--      --:--      00:57  3.0s    0.0  The Glass Meridian

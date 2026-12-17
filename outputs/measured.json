@@ -1,0 +1,29 @@
+{
+  "sample": "The Glass Meridian (original fictional film transcript)",
+  "transcript_cues": 54,
+  "scenes": 10,
+  "source_duration_s": 600.7,
+  "target_trailer_s": 60,
+  "trailer_duration_s": 60.0,
+  "dialogue_cuts": 10,
+  "total_cuts_incl_title_card": 11,
+  "beats": [
+    "cold_open",
+    "setup",
+    "setup",
+    "escalation",
+    "escalation",
+    "escalation",
+    "escalation",
+    "escalation",
+    "climax_tease",
+    "climax_tease",
+    "title_card"
+  ],
+  "mean_hook_score": 64.9,
+  "top_hook_score": 67.8,
+  "spoiler_segments_excluded": 5,
+  "compression_ratio": 10.0,
+  "plan_runtime_ms": 61.3,
+  "runtime_dependencies": 0
+}
